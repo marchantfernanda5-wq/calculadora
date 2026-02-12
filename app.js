@@ -1,0 +1,1 @@
+document.getElementById('btnCalcular').onclick=()=>{const km=Number(document.getElementById('km').value);const t=120000+(km*2000);document.getElementById('resultado').innerText='$'+t.toLocaleString('es-CL');};
